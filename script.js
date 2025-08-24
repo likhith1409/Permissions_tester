@@ -1,21 +1,10 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const loginBtn = document.getElementById('login-btn');
     const locationBtn = document.getElementById('location-btn');
     const cameraBtn = document.getElementById('camera-btn');
     const uploadBtn = document.getElementById('upload-btn');
     const ipBtn = document.getElementById('ip-btn');
     const fileInput = document.getElementById('file-input');
     const outputDiv = document.getElementById('output');
-
-    loginBtn.addEventListener('click', () => {
-        const username = document.getElementById('username').value;
-        const password = document.getElementById('password').value;
-        if (username === 'user' && password === 'password') {
-            outputDiv.innerHTML = `<span class="success">Login Success!</span>`;
-        } else {
-            outputDiv.innerHTML = `<span class="error">Invalid credentials.</span>`;
-        }
-    });
 
     locationBtn.addEventListener('click', () => {
         if (navigator.geolocation) {

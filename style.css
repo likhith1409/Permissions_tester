@@ -26,15 +26,6 @@ h1, h2 {
     margin-bottom: 1.5rem;
 }
 
-input[type="text"],
-input[type="password"] {
-    width: 100%;
-    padding: 0.75rem;
-    margin-bottom: 1rem;
-    border: 1px solid #ddd;
-    border-radius: 4px;
-    box-sizing: border-box;
-}
 
 button {
     width: 100%;
@@ -83,12 +74,6 @@ button:hover {
     word-wrap: break-word;
 }
 
-.login-hint {
-    font-size: 0.8rem;
-    color: #666;
-    text-align: center;
-    margin-bottom: 1rem;
-}
 
 .image-preview {
     display: flex;

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Checks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>All Checks</h1>
+        <div class="test-section">
+            <h2>Login Test</h2>
+            <p class="login-hint">Hint: username: user, password: password</p>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button id="login-btn">Login</button>
+        </div>
+        <div class="test-section">
+            <h2>Functionality Test</h2>
+            <button id="location-btn">Get Location</button>
+            <button id="camera-btn">Access Camera</button>
+            <button id="upload-btn">Upload File</button>
+            <button id="ip-btn">Get IP Address</button>
+            <input type="file" id="file-input" multiple accept="image/*" style="display: none;">
+        </div>
+        <div class="image-preview" id="image-preview"></div>
+        <div class="output-section">
+            <h2>Output</h2>
+            <div id="output"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
